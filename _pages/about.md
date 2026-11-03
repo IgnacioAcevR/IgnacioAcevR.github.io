@@ -4,10 +4,11 @@ permalink: /
 title: "Ignacio Acevedo Ramos"
 excerpt: "PhD student in mathematics at Université Paris-Saclay"
 header:
-  overlay_image: punta-arenas-banner.jpg
+  academic_banner: true
+  overlay_image: banners/home.jpg
   overlay_color: "#213647"
   overlay_filter: 0.56
-  caption: "Punta Arenas, Chile"
+  caption: "Orsay, France"
 redirect_from:
   - /about/
   - /about.html

@@ -3,6 +3,11 @@ layout: archive
 title: "CV"
 permalink: /cv/
 author_profile: true
+header:
+  academic_banner: true
+  overlay_image: banners/cv.jpg
+  overlay_color: "#213647"
+  overlay_filter: 0.56
 redirect_from:
   - /resume
 ---
