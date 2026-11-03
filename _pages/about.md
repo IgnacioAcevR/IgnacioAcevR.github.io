@@ -20,24 +20,23 @@ I am a third-year PhD student at the [Laboratoire de Mathématiques d’Orsay](h
 
 ## Research
 
-I study partial differential equations arising in mathematical physics. My current work concerns kinetic–fluid models of plasmas, with a focus on the rigorous derivation of ion-acoustic waves in the long-wavelength regime.
+I study partial differential equations arising in mathematical physics. My current work concerns stability of dispersive equations and kinetic–fluid models of plasmas. I explore how solutions to nonlinear equations behave, employing methods of energy estimates, spectral analysis and virial identities.
 
-I also work on the stability of nonlinear dispersive waves, particularly kinks for the Yang–Mills field on black hole backgrounds.
+I have always been fascinated by the richness of mathematical structures arising from nonlinear physical phenomena, and I remain enthusiastic about exploring new problems at this interface.
 
-## Selected publication
+## News and Updates
 
-**Kink dynamics for the Yang–Mills field in an extremal Reissner–Nordström black hole**, with Claudio Muñoz. Accepted for publication in *Memoirs of the American Mathematical Society*.
+* **July 2026:** Paper accepted for publication in the [*Memoirs of the American Mathematical Society*](https://www.ams.org/cgi-bin/mstrack/accepted_papers/memo).
+* **June 2026:** Posted an updated version of the preprint *"Kink dynamics for the Yang-Mills field in an extremal Reissner-Nordström black hole"* (joint with C. Muñoz) on [arXiv:2501.12790v4](https://arxiv.org/abs/2501.12790v4) including referee suggestions.
 
-[arXiv] · [All publications]({{ '/publications/' | relative_url }})
+## Contact Information
 
-## Selected talk
+I am always open to discussions, questions about my work, or potential collaborations. Please feel free to reach out to me at my primary research address below:
 
-**Kink dynamics for the Yang–Mills field in an extremal black hole**, Laboratoire de Mathématiques d’Orsay, May 2026.
+* **Email:** `ignacio-andres.acevedo-ramos [at] cnrs.fr`
+* **Office:** Room 3A20, Bâtiment 307 (Laboratoire de Mathématiques d'Orsay)
 
-[Talk details]({% link _talks/2026-05-26-kink-dynamics-orsay.md %}) · [Slides]({{ '/files/seminaire-DIM-UCHILE-2025.pdf' | relative_url }}) · [All talks]({{ '/talks/' | relative_url }})
+## Related topics
 
-## Elsewhere on this site
+Please visit the fantastic website of my colleague [Arthur Yax](https://arthur-yax.pages.math.cnrs.fr/) at LMO.
 
-[Teaching]({{ '/teaching/' | relative_url }}) · [Notes and blog posts]({{ '/blog-posts/' | relative_url }}) · [Photos and visits]({{ '/portfolio/' | relative_url }})
-
-[arXiv]: https://arxiv.org/abs/2501.12790
